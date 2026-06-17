@@ -1,0 +1,70 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins&display=swap');
+
+body {
+  margin: 0;
+  font-family: "Poppins",sans-serif;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background-color:hwb(76 91% 1%);
+}
+
+code {
+  font-family: source-code-pro, Menlo, Monaco, Consolas, 'Courier New',
+    monospace;
+}
+
+.custom-bg {
+  background-color: hwb(76 91% 1%);
+} 
+
+.text-color {
+  color:#25493F;
+}
+
+.text-color2 {
+  color:#f7fce8;
+}
+
+.border-color {
+  border-color: #25493F;
+}
+
+.custom-bg-text {
+  color:#FDF1E7;
+}
+
+.bg-color {
+  background-color: #25493F;
+}
+
+.rounded-card {
+  padding: 1.5em .5em .5em;
+  border-radius: 2em;
+  box-shadow: 0 5px 10px rgba(0,0,0,.2);
+}
+
+.rounded-card2 {
+  padding: .5em .5em .5em;
+  border-radius: .5em;
+}
+
+.rounded-card3 {
+  padding: .5em .5em .5em;
+  border-radius: .5em;
+  background-color: #25493F;
+  box-shadow: 0 5px 10px rgba(0,0,0,.2);
+}
+
+.form-card {
+  padding: .2em .2em .2em;
+  border-radius: 1em;
+  box-shadow: 0 5px 10px rgba(0,0,0,.2);
+}
+
+.card {
+  transition: transform 0.2s ease;
+}
+
+.card:hover .product-card  {
+  transform: scale(1.02);
+}
